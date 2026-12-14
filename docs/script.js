@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://level3-task-api.onrender.com";
 
 const taskForm = document.getElementById("taskForm");
 const tasksContainer = document.getElementById("tasks");
